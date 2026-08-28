@@ -1,0 +1,5 @@
+a=10
+b=20
+
+c= a // here I am taking the value of "a" and giving to "c" that becomes 10.
+a= bb// now I am taking "b" and give back to "a" becomes 20
